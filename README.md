@@ -40,9 +40,9 @@ To test the login functionality in the Live Demo, you can use the following pre-
 
 ## 📸 Preview
 
-<img width="100%" alt="Project_ReadMe_1" src="https://github.com/user-attachments/assets/ecf0a853-ac96-48a5-ab52-f5c57d7a00d9" />
+<img width="100%" alt="Project_Preview_1" src="https://github.com/user-attachments/assets/ecf0a853-ac96-48a5-ab52-f5c57d7a00d9" />
 <br><br>
-<img width="100%" alt="Project_ReadMe_2" src="https://github.com/user-attachments/assets/de20b068-3526-4eef-81fc-55d73f5066f9" />
+<img width="100%" alt="Project_Preview_2" src="https://github.com/user-attachments/assets/de20b068-3526-4eef-81fc-55d73f5066f9" />
 
 ---
 
